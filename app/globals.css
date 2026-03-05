@@ -317,3 +317,12 @@ html {
 /* (mobile menu animations handled by motion/react) */
 
 /* Mobile menu overlay background is handled in `MobileNav` to exactly match the React app. */
+
+/* Footer specific styles */
+footer {
+  background-color: var(--footer-background);
+}
+
+:root {
+  --footer-background: #123456; /* New footer background color */
+}
